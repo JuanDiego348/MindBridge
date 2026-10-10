@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "661679436620",
+    "project_id": "stoicquest-ea084",
+    "storage_bucket": "stoicquest-ea084.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661679436620:android:25c3831cac9766de3195e9",
+        "android_client_info": {
+          "package_name": "com.example.mindbridge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "661679436620-mt7q6l4cbu7l9h77r306gt4bp6ln609i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKIrg1KhNRJgKFxonPUnpFoIe-juExGU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "661679436620-mt7q6l4cbu7l9h77r306gt4bp6ln609i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

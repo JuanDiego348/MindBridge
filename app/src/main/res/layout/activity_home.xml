@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#F5F5F5"
+    tools:ignore="HardcodedText, Autofill">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿Cómo te sientes hoy?"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1B5E20"
+        android:layout_marginBottom="24dp" />
+
+    <!-- RadioGroup para seleccionar el estado emocional -->
+    <RadioGroup
+        android:id="@+id/rgEmociones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="20dp">
+
+        <RadioButton
+            android:id="@+id/rbFeliz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😊 Tranquilo / Feliz"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/rbCalma"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌿 En Paz / Enfocado"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/rbAnsioso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ Ansioso / Estresado"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/rbTriste"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌧️ Abrumado / Triste"
+            android:textSize="16sp" />
+    </RadioGroup>
+
+    <!-- Campo para nota de reflexión mental -->
+    <EditText
+        android:id="@+id/etNota"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Escribe una breve reflexión sobre tu día..."
+        android:inputType="textMultiLine"
+        android:gravity="top|start"
+        android:padding="12dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnGuardarEmocion"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="GUARDAR REGISTRO (+10 PTS)"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
